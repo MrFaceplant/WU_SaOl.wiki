@@ -1,0 +1,4 @@
+Wiki
+så här gjorde jag:
+
+Först gjorde jag en planering, jag tänkte göra en reseblogg om någon som reser i världen. Sen gjorde jag en mockup av webbsidan, så som jag hade tänkt mig att den skulle se ut. det första jag gjorde var startsidan, jag hade vid det här laget bestämt mig för att göra bloggen specifikt om resor till städer. efter jag gjort startsidan, med en meny, och lagt till en bakgrund, så skapade jag de andra tre sidorna utifrån den, jag gjorde en sida med själva bloggen på, en med en kontakt ruta, och en "om mig" sida. sen skrev jag bloggen och resten av det, det blev inte mycket får jag medge men tiden var knapp eftersom jag inte planerat så väl. 
